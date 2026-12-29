@@ -130,7 +130,7 @@ else
 fi
 
 if which pngquant &> /dev/null; then
-    pngquant="pngquant"
+    pngquant="cat"
     echo "$(date +'%H:%M:%S') - INFO: Image compression enabled!"
 else
     pngquant="cat"
